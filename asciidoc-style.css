@@ -339,7 +339,7 @@ em {
   padding-left: 0;
 }
 
-/* Compact reference layout, limited to the Henrik-Esa system. */
+/* Compact reference layout shared by Henrik-Esa and Heikki-Esa. */
 body.henrik-system {
   --primary-color: #343434;
   --secondary-color: #606060;

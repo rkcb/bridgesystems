@@ -1,0 +1,93 @@
+[[competitive-responses-5542]]
+=== Vastaukset yhden tason väriavauksiin häirinnän jälkeen (5542)
+
+Me avaamme, seuraava vastustaja kahdentaa tai välitarjoaa. Taulukoissa vastustajan tarjous on sulkeissa.
+
+==== Tuki avausvärissä
+
+[cols="2,2,3",options="header"]
+|===
+|Avaus |Avaajan vähimmäispituus |Vastaajan tuki tavallisessa korotuksessa ja cue-tarjouksessa
+|1&nbsp;[green]##&clubs;## |2 ristiä |5+ ristiä
+|1&nbsp;[red]##&diams;## |4 ruutua |4+ ruutua
+|1&nbsp;[red]##&hearts;## / 1&nbsp;[black]##&spades;## |5 korttia |3+ korttia avatussa ylävärissä
+|===
+
+Ristikorotuksen jälkeen yhteisiä ristejä voi olla vain seitsemän.
+
+* *Hyppykorotus alle täyspelin* on heikko esto. Hyppy uuteen väriin ei kuulu tähän sääntöön.
+* *Suora luonnollinen täyspeli* on loppusitoumus.
+* *Halvin tarjous vastustajan luonnollisesti tarjoamassa värissä* (cue) näyttää tuen ja vähintään inviittivoiman (11+p). Tarjous vaatii vastauksen.
+* *Hyppy vastustajan värissä* (splintteri) näyttää tuen ja 0–1 korttia vastustajan värissä. Se on täyspelivaatimus, ei ehdotus pelata vastustajan väriä.
+
+==== Vastustaja ilmaisukahdentaa
+
+*Vastakahdennus* lupaa 11+p ilman tukea ja on rankaisuhakuinen. Kahdennus ei nimeä väriä, joten tukea ei voi näyttää tarjoamalla vastustajan väriä.
+
+[cols="2,3",options="header"]
+|===
+|1&nbsp;[red]##&hearts;## – (Dbl) – ? |Merkitys
+|Passi |[review]#Ehdotus#: ei sopivaa omaa tarjousta.
+|1&nbsp;[black]##&spades;## |[review]#Ehdotus#: luonnollinen, 4+ pataa, yhden kierroksen vaatimus.
+|2&nbsp;[red]##&hearts;## |Tavallinen korotus, 3+ herttaa. [review]#Ehdotus#: 6–10 p, ei vaatimus.
+ifdef::jacoby-after-double[]
+|2NT |<<jacoby-2nt,Jacoby 2NT>>: 4+ herttaa ja 13+p, [forcing]#täyspelivaatimus#. Sama sopimus pata-avauksen jälkeen patatuella.
+endif::[]
+|3&nbsp;[red]##&hearts;## |Heikko estokorotus.
+|4&nbsp;[red]##&hearts;## |Loppusitoumus.
+|===
+
+ifdef::jacoby-after-double[]
+*Sovittava:* miten näytetään vähintään inviittitasoinen tuki ilmaisukahdennuksen jälkeen, kun Jacoby 2NT ei sovellu.
+endif::[]
+ifndef::jacoby-after-double[]
+*Sovittava:* miten näytetään vähintään inviittitasoinen tuki ilmaisukahdennuksen jälkeen.
+endif::[]
+
+==== Yhden tason värivälitarjous
+
+[cols="2,3,2",options="header"]
+|===
+|1&nbsp;[red]##&diams;## – (1&nbsp;[red]##&hearts;##) – ? |Merkitys |Voima
+|Dbl |Negatiivinen kahdennus, tasan 4 pataa |7+p
+|1&nbsp;[black]##&spades;## |5+ pataa |6+p
+|1NT |Luonnollinen, herttapito |6–10 p
+|2&nbsp;[green]##&clubs;## |5+ ristiä |11+p
+|2&nbsp;[red]##&diams;## |Tavallinen korotus, 4+ ruutua |6–10 p
+|2&nbsp;[red]##&hearts;## |Tukicue, 4+ ruutua |11+p, vähintään inviitti
+|2NT |Herttapito, ei ruututukea |11–12 p, inviitti
+|3&nbsp;[red]##&diams;## |Estokorotus |Heikko
+|3&nbsp;[red]##&hearts;## |Splintteri, 4+ ruutua ja 0–1 herttaa |Täyspelivaatimus
+|===
+
+[review]#Ehdotus#: uusi väri ilman hyppyä vaatii yhden kierroksen. Tavallinen korotus ja luonnollinen sangivastaus eivät vaadi jatkoa.
+
+==== Kahden tason värivälitarjous
+
+Sarjassa *1&nbsp;[red]##&diams;## – (2&nbsp;[green]##&clubs;##) – ?* suora 2&nbsp;[red]##&hearts;## lupaa 5+ herttaa ja 11+p.
+[review]#Ehdotus#: negatiivinen kahdennus etsii ylävärisopivuutta ja näyttää vähintään yhden neljän kortin ylävärin. Kahdennuksen pistealaraja on *sovittava*.
+
+[cols="2,3",options="header"]
+|===
+|1&nbsp;[black]##&spades;## – (2&nbsp;[red]##&hearts;##) – ? |Merkitys
+|2&nbsp;[black]##&spades;## |Tavallinen korotus, 3+ pataa.
+|3&nbsp;[red]##&hearts;## |Tukicue, 3+ pataa ja 11+p, vähintään inviitti.
+|3&nbsp;[black]##&spades;## |Heikko esto: vastaaja ohittaa alimman mahdollisen patakorotuksen.
+|4&nbsp;[red]##&hearts;## |Splintteri: patatuki ja 0–1 herttaa, täyspelivaatimus.
+|4&nbsp;[black]##&spades;## |Loppusitoumus.
+|===
+
+==== Sangi- ja estovälitarjoukset
+
+[review]#Ehdotus#: seuraavat jatkot koskevat luonnollisia välitarjouksia.
+
+[cols="3,4",options="header"]
+|===
+|Sarja |Merkitys
+|1&nbsp;[green]##&clubs;## – (1NT) – Dbl |Rankaisukahdennus, 9+p. Sama sääntö kaikkien yhden tason väriavausten jälkeen.
+|1&nbsp;[black]##&spades;## – (3&nbsp;[red]##&hearts;##) – Dbl |Negatiivinen kahdennus, hakee peliväriä. Kahdennuksen yläraja on *sovittava*.
+|1&nbsp;[black]##&spades;## – (3&nbsp;[red]##&hearts;##) – 3&nbsp;[black]##&spades;## |Alin mahdollinen patakorotus, ei hyppy eikä esto.
+|1&nbsp;[black]##&spades;## – (3&nbsp;[red]##&hearts;##) – 4&nbsp;[black]##&spades;## |Loppusitoumus.
+|===
+
+Keinotekoisen välitarjouksen jälkeen selvitetään ensin vastustajan näyttämät värit. Tukicue ja splintteri eivät automaattisesti perustu tarjottuun väriin.

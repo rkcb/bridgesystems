@@ -1,0 +1,46 @@
+[[jacoby-2nt]]
+== Jacoby 2NT
+
+Vastaus 2NT avaukseen 1&nbsp;[red]##&hearts;## tai 1&nbsp;[black]##&spades;## lupaa *vähintään neljän kortin tuen ja 13+p*.
+Se on [forcing]#täyspelivaatimus#. Avausväri on sovittu valtiksi.
+
+Jacoby 2NT on käytössä myös vastustajan ilmaisukahdennuksen jälkeen, mutta ei väri- tai sangivälitarjouksen jälkeen.
+
+=== Avaajan toinen tarjous
+
+[cols="2,2,3,1",options="header"]
+|===
+|1&nbsp;[red]##&hearts;## – 2NT; ? |1&nbsp;[black]##&spades;## – 2NT; ? |Merkitys |Pisteet
+|3&nbsp;[green]##&clubs;## / 3&nbsp;[red]##&diams;## / 3&nbsp;[black]##&spades;##
+|3&nbsp;[green]##&clubs;## / 3&nbsp;[red]##&diams;## / 3&nbsp;[red]##&hearts;##
+|Lyhyys tarjotussa värissä (0–1 korttia) |11+
+
+|3&nbsp;[red]##&hearts;## |3&nbsp;[black]##&spades;##
+|Vähintään 6 valttia, ei lyhyyttä |15+
+
+|3NT |3NT |5–3–3–2 tai 5–4–2–2, tasan 5 valttia |16–18
+
+|4&nbsp;[green]##&clubs;## / 4&nbsp;[red]##&diams;##
+|4&nbsp;[green]##&clubs;## / 4&nbsp;[red]##&diams;## / 4&nbsp;[red]##&hearts;##
+|Vahva sivuväri tarjotussa värissä |11+
+
+|4&nbsp;[red]##&hearts;## |4&nbsp;[black]##&spades;##
+|Ei lyhyyttä |Minimi
+|===
+
+*Sovittava:* miten avaaja tarjoaa muilla käsillä ja kumpi näytetään ensin, jos kädessä on sekä lyhyys että vahva sivuväri.
+
+=== Vastaajan jatkot
+
+* Jos valttia voi vielä tarjota kolmen tasolla, vastaaja pyytää sillä avaajalta kontrollitarjousta.
+* Sivuvärin kontrollitarjous osoittaa lisävoimaa.
+* Nosto valttitäyspeliin näyttää minimin.
+
+[cols="3,2",options="header"]
+|===
+|Tarjoussarja |Tulkinta
+|1&nbsp;[red]##&hearts;## – 2NT; 3&nbsp;[green]##&clubs;## – 3&nbsp;[red]##&hearts;##
+|Avaaja näyttää ristilyhyyden. Vastaaja pyytää kontrollitarjousta.
+|1&nbsp;[black]##&spades;## – (Dbl) – 2NT – (passi); 3&nbsp;[red]##&diams;## – (passi) – 4&nbsp;[black]##&spades;##
+|Jacoby on voimassa kahdennuksesta huolimatta. Avaaja näyttää ruutulyhyyden ja vastaaja miniminsä.
+|===

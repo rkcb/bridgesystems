@@ -1,11 +1,13 @@
 = Heikki ja Esa
 :lang: fi
+:role: henrik-system
 :stylesheet: asciidoc-style.css
 :linkcss:
 :toc:
 :toc-title: Sisällysluettelo
 :toclevels: 1
 :sectanchors:
+:jacoby-after-double:
 
 ++++
 <a href="index.html" class="back-link">← Kaikki systeemit</a>
@@ -13,17 +15,29 @@
 
 Tarjoussysteemin runko. Merkintä *Sovittava* tarkoittaa, ettei sopimusta ole vielä kirjattu.
 
-== Avaukset ja vastaukset
+== Avaukset
 
-[cols="1,2,2",options="header"]
+Yhden tason väriavaukset: 5542.
+
+[cols="1,2,1",options="header"]
 |===
-|Avaus |Merkitys |Vastaukset ja jatkot
-|1&clubs; / 1&diams; |Sovittava |Sovittava
-|1&hearts; / 1&spades; |Sovittava |Sovittava
-|1NT / 2NT |Sovittava |Sovittava
-|Kahden tason väriavaukset |Sovittava |Sovittava
-|Kolmen tason ja korkeammat avaukset |Sovittava |Sovittava
+|Avaus |Merkitys |Pisteet
+|1&nbsp;[green]##&clubs;## |Vähintään 2 ristiä |11+
+|1&nbsp;[red]##&diams;## |Vähintään 4 ruutua |11+
+|1&nbsp;[red]##&hearts;## |Vähintään 5 herttaa |11+
+|1&nbsp;[black]##&spades;## |Vähintään 5 pataa |11+
+|1NT / 2NT |Sovittava |
+|2&nbsp;[green]##&clubs;## |Sovittava |
+|2&nbsp;[red]##&diams;## / 2&nbsp;[red]##&hearts;## / 2&nbsp;[black]##&spades;## |Luonnollinen heikko avaus |6-10
+|3&nbsp;[green]##&clubs;## / 3&nbsp;[red]##&diams;## / 3&nbsp;[red]##&hearts;## / 3&nbsp;[black]##&spades;## |Luonnollinen heikko avaus tarjotussa värissä |6-10
+|3NT |Gambling 3NT: 7k alaväri, jossa AKQ |
+|4&nbsp;[green]##&clubs;## / 4&nbsp;[red]##&diams;## / 4&nbsp;[red]##&hearts;## / 4&nbsp;[black]##&spades;## |Estoavaus tarjotussa värissä |
+|4NT ja korkeammat avaukset |Sovittava |
 |===
+
+include::conventions/inverted-minors.adoc[]
+
+include::conventions/jacoby-2nt.adoc[]
 
 == Kilpaileva tarjoaminen
 
@@ -32,9 +46,13 @@ Tarjoussysteemin runko. Merkintä *Sovittava* tarkoittaa, ettei sopimusta ole vi
 |Tilanne |Sopimus
 |Välitarjoukset |Sovittava
 |Kahdennukset |Sovittava
-|Puolustus vastustajan 1NT-avausta vastaan |Sovittava
-|Jatkot vastustajan häirinnän jälkeen |Sovittava
+|Puolustus vastustajan 1NT-avausta vastaan |<<multi-landy,Multi-Landy>>
+|Jatkot vastustajan häirinnän jälkeen |<<competitive-responses-5542,Vastaukset yhden tason väriavauksiin (5542)>>. <<inverted-minors,Käänteiset alavärikorotukset>> eivät ole käytössä.
 |===
+
+include::conventions/multi-landy.adoc[]
+
+include::conventions/competitive-responses-5542.adoc[]
 
 == Lähdöt ja merkinannot
 

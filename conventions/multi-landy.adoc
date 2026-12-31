@@ -1,0 +1,52 @@
+[[multi-landy]]
+=== Multi-Landy vastustajan 1NT-avausta vastaan
+
+Vastustaja avaa luonnollisella 1NT:llä. Jatkoissa vastustajat passaavat.
+
+[cols="1,3",options="header"]
+|===
+|Välitarjous |Merkitys
+|Kahdennus |[review]#Ehdotus#: rankaisukahdennus.
+|2&nbsp;[green]##&clubs;## |Molemmat ylävärit, vähintään 5–4.
+|2&nbsp;[red]##&diams;## |Yksi pitkä yläväri, vähintään 6 korttia (Multi).
+|2&nbsp;[red]##&hearts;## |Vähintään 5 herttaa ja vähintään 4 korttia jommassakummassa alavärissä.
+|2&nbsp;[black]##&spades;## |Vähintään 5 pataa ja vähintään 4 korttia jommassakummassa alavärissä.
+|2NT |[review]#Ehdotus#: molemmat alavärit, vähintään 5–5.
+|===
+
+==== Molemmat ylävärit: (1NT) – 2&nbsp;[green]##&clubs;## – (passi) – ?
+
+[cols="1,2,2",options="header"]
+|===
+|Vastaus |Merkitys |Välitarjoajan jatko
+|2&nbsp;[red]##&diams;## |Ylävärit ovat yhtä pitkät. Tarjoa parempi ylävärisi. |2&nbsp;[red]##&hearts;## tai 2&nbsp;[black]##&spades;##.
+|2&nbsp;[red]##&hearts;## / 2&nbsp;[black]##&spades;## |Loppusitoumus tarjotussa värissä. |Passi.
+|3&nbsp;[red]##&hearts;## / 3&nbsp;[black]##&spades;## |[review]#Ehdotus#: täyspeli-inviitti tarjotussa värissä, vähintään 4 kortin tuki. |Minimillä passi, maksimilla nosto täyspeliin samassa värissä.
+|===
+
+*Esimerkki:* (1NT) – 2&nbsp;[green]##&clubs;## – (passi) – 3&nbsp;[black]##&spades;## – (passi) – ?
+Välitarjoaja passaa minimillä ja tarjoaa maksimilla 4&nbsp;[black]##&spades;##.
+
+==== Yksi pitkä yläväri: (1NT) – 2&nbsp;[red]##&diams;## – (passi) – ?
+
+[review]#Ehdotus#: käytetään Multi-avauksen jatkoja.
+
+* 2&nbsp;[red]##&hearts;## = välitarjoaja passaa hertalla ja tarjoaa padalla 2&nbsp;[black]##&spades;##.
+* 2NT = vähintään inviittivoima. Välitarjoajan on kerrottava ylävärinsä ja voimansa.
+
+[cols="1,1,1",options="header"]
+|===
+|Välitarjoajan yläväri |Minimi: vastaus 2NT:hen |Maksimi: vastaus 2NT:hen
+|Hertta |3&nbsp;[green]##&clubs;## |3&nbsp;[red]##&hearts;##
+|Pata |3&nbsp;[red]##&diams;## |3&nbsp;[black]##&spades;##
+|===
+
+*Esimerkki:* (1NT) – 2&nbsp;[red]##&diams;## – (passi) – 2NT – (passi) – ?
+Vastaajalla on inviittivoima ja tuki kumpaankin yläväriin.
+
+* Välitarjoaja tarjoaa 3&nbsp;[green]##&clubs;## (hertta, minimi). Vastaaja tarjoaa 3&nbsp;[red]##&hearts;## loppusitoumukseksi.
+* Välitarjoaja tarjoaa 3&nbsp;[red]##&hearts;## (hertta, maksimi). Vastaaja tarjoaa täyspelin 4&nbsp;[red]##&hearts;##.
+
+Lähteet: https://news.cuebids.com/conventions/multi-landy[Cuebids: Multi Landy],
+https://leonardobridge.com/en/multi-landy/[Leonardo Bridge: Multi Landy] ja
+https://www.bridgetastic.com/blog/multi-2-diamonds[Bridgetastic: Multi 2 Diamonds].

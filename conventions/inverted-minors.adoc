@@ -1,0 +1,43 @@
+[[inverted-minors]]
+== Käänteiset alavärikorotukset (Inverted Minors)
+
+Käänteiset korotukset ovat käytössä vain häiriöttömässä sarjassa, myös silloin kun vastaaja on jo passannut.
+Vastustajan kahdennuksen tai välitarjouksen jälkeen ne eivät ole käytössä.
+
+Vastaajalla on *vähintään 5 ristiä ristiavaukseen tai 4 ruutua ruutuavaukseen*.
+Kummassakaan ylävärissä ei ole neljää tai useampaa korttia.
+Jos avaajalla on vain kaksi ristiä, yhteisiä ristejä voi olla seitsemän.
+
+[cols="2,2,2,3",options="header"]
+|===
+|Ristiavaus |Ruutuavaus |Vastaajan voima |Merkitys
+|1&nbsp;[green]##&clubs;## – 2&nbsp;[green]##&clubs;##
+|1&nbsp;[red]##&diams;## – 2&nbsp;[red]##&diams;##
+|Vähintään 11 arvopistettä (HCP)
+|[forcing]#Yhden kierroksen vaatimus#, ei täyspelivaatimus.
+
+|1&nbsp;[green]##&clubs;## – 3&nbsp;[green]##&clubs;##
+|1&nbsp;[red]##&diams;## – 3&nbsp;[red]##&diams;##
+|6–10 p
+|Heikko hyppykorotus, ei vaatimus.
+|===
+
+Jakopisteitä ei lasketa mukaan 11 arvopisteen alarajaan.
+
+=== Jatkot kahden tason korotuksen jälkeen
+
+[review]#Ehdotus#: pari selvittää, riittävätkö sivuvärien pidot sangipeliin.
+
+* Uusi väri alle 3NT:n näyttää pidon tarjotussa värissä ja vaatii vastauksen.
+* Minimillä avaaja tarjoaa 2NT, kun sivuväreissä on pidot. Jos sangipeli ei sovi, avaaja tarjoaa kolme avausväriä. Kumpaankin saa passata.
+
+[cols="3,4",options="header"]
+|===
+|Esimerkkisarja |Perustelu
+|1&nbsp;[green]##&clubs;## – 2&nbsp;[green]##&clubs;##; 2NT – passi
+|Avaajalla on minimi ja sivuvärien pidot. Vastaajan voima ei riitä täyspeliin.
+|1&nbsp;[red]##&diams;## – 2&nbsp;[red]##&diams;##; 3&nbsp;[red]##&diams;## – passi
+|Avaajalla on minimi, eikä sangipeli sovi. Vastaaja tyytyy ruutuosamerkintään.
+|1&nbsp;[red]##&diams;## – 2&nbsp;[red]##&diams;##; 2&nbsp;[red]##&hearts;## – 3NT
+|Avaaja näyttää herttapidon. Vastaajalla on pidot ristissä ja padassa, ja yhteisvoima riittää täyspeliin.
+|===
