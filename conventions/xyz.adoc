@@ -1,0 +1,21 @@
+[[xyz]]
+== XYZ
+
+XYZ on käytössä sarjan 1x - 1y - 1z jälkeen, kun parin kaikki kolme tarjousta ovat yhden tasolla ja vastustajat ovat vain passanneet.
+Avaajan toinen tarjous voi olla myös 1NT.
+
+[cols="1,3",options="header"]
+|===
+|Vastaajan toinen tarjous |Merkitys ja jatkot
+|2&nbsp;[green]##&clubs;##
+|Avaajan on tarjottava 2&nbsp;[red]##&diams;##. Vastaaja passaa pelatakseen ruutua tai tekee inviitin: 2NT näyttää tasaisen käden, oman värin toisto vähintään viiden kortin värin.
+|2&nbsp;[red]##&diams;##
+|Keinotekoinen [forcing]#täyspelivaatimus#. Avaaja kuvaa kättään.
+|2NT
+|Siirto ristiin. Avaajan on tarjottava 3&nbsp;[green]##&clubs;##, johon vastaaja aina passaa.
+|===
+
+=== Esimerkkejä
+
+* 1&nbsp;[red]##&diams;## - 1&nbsp;[red]##&hearts;##; 1NT - 2NT; 3&nbsp;[green]##&clubs;## - passi: loppusitoumus on 3&nbsp;[green]##&clubs;##.
+* 1&nbsp;[red]##&diams;## - 1&nbsp;[red]##&hearts;##; 1NT - 2&nbsp;[green]##&clubs;##; 2&nbsp;[red]##&diams;## - 2NT: inviitti tasaisella kädellä.

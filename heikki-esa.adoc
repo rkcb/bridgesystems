@@ -39,6 +39,8 @@ include::conventions/inverted-minors.adoc[]
 
 include::conventions/jacoby-2nt.adoc[]
 
+include::conventions/xyz.adoc[]
+
 == Kilpaileva tarjoaminen
 
 [cols="1,2",options="header"]
