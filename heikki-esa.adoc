@@ -1,0 +1,47 @@
+= Heikki ja Esa
+:lang: fi
+:stylesheet: asciidoc-style.css
+:linkcss:
+:toc:
+:toc-title: Sisällysluettelo
+:toclevels: 1
+:sectanchors:
+
+++++
+<a href="index.html" class="back-link">← Kaikki systeemit</a>
+++++
+
+Tarjoussysteemin runko. Merkintä *Sovittava* tarkoittaa, ettei sopimusta ole vielä kirjattu.
+
+== Avaukset ja vastaukset
+
+[cols="1,2,2",options="header"]
+|===
+|Avaus |Merkitys |Vastaukset ja jatkot
+|1&clubs; / 1&diams; |Sovittava |Sovittava
+|1&hearts; / 1&spades; |Sovittava |Sovittava
+|1NT / 2NT |Sovittava |Sovittava
+|Kahden tason väriavaukset |Sovittava |Sovittava
+|Kolmen tason ja korkeammat avaukset |Sovittava |Sovittava
+|===
+
+== Kilpaileva tarjoaminen
+
+[cols="1,2",options="header"]
+|===
+|Tilanne |Sopimus
+|Välitarjoukset |Sovittava
+|Kahdennukset |Sovittava
+|Puolustus vastustajan 1NT-avausta vastaan |Sovittava
+|Jatkot vastustajan häirinnän jälkeen |Sovittava
+|===
+
+== Lähdöt ja merkinannot
+
+[cols="1,2",options="header"]
+|===
+|Tilanne |Sopimus
+|Lähdöt valttipeliä vastaan |Sovittava
+|Lähdöt sangipeliä vastaan |Sovittava
+|Merkinannot ja sakaus |Sovittava
+|===
