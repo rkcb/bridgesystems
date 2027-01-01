@@ -13,7 +13,7 @@ Lähtökortti on lihavoitu ja alleviivattu.
 | [.underline]##**Q**##Jx | [.underline]##**Q**##Jx |
 | [.underline]##**J**##T9 | [.underline]##**J**##T9 |
 | [.underline]##**T**##9x | [.underline]##**T**##9x |
-| xx[.underline]##**x**## | xx[.underline]##**x**## | Kolmesta pienestä lähdetään usein pienimmällä. Vaihtoehtoja ovat MUD (ensin keskimmäinen, sitten suurin ja viimeiseksi pienin) tai lähtö suurimmalla, joka voidaan tulkita lähdöksi kahdesta kortista.
+| x[.underline]##**x**##x | x[.underline]##**x**##x | MUD: kolmesta pienestä ensin keskimmäinen, sitten suurin ja viimeiseksi pienin.
 | A[.underline]##**K**##Jx | A[.underline]##**K**##Jx |
 | [.underline]##**A**##QJx | A[.underline]##**Q**##Jx | Valttipeliä vastaan lähtö ässällä.
 | [.underline]##**A**##JT9 | A[.underline]##**J**##T9 | Valttipeliä vastaan lähtö ässällä.
