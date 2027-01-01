@@ -2,30 +2,30 @@
 == Vakiolähdöt
 
 Korttiyhdistelmissä A = ässä, K = kuningas, Q = rouva, J = jätkä, T = kymppi ja x = pieni kortti.
-Taulukko näyttää korttiyhdistelmät. Lähtökortti on merkitty huomautuksiin silloin, kun se on erikseen määritelty.
+Lähtökortti on lihavoitu ja alleviivattu.
 
 [%header, cols="1,1,4"]
 |===
 | Valttipeliä vastaan | Sangipeliä vastaan | Huomautus
-| xx | xx | Kaikki kahden kortin yhdistelmät, esim. AK, KJ, QJ, J5 ja 32.
-| AKx | AKx |
-| KQx | KQx |
-| QJx | QJx |
-| JT9 | JT9 |
-| T9x | T9x |
-| xxx | xxx | Kolmesta pienestä lähdetään usein pienimmällä. Vaihtoehtoja ovat MUD (ensin keskimmäinen, sitten suurin ja viimeiseksi pienin) tai lähtö suurimmalla, joka voidaan tulkita lähdöksi kahdesta kortista.
-| AKJx | AKJx |
-| AQJx | AQJx | Valttipeliä vastaan lähtö ässällä.
-| AJT9 | AJT9 | Valttipeliä vastaan lähtö ässällä.
-| AT9x | AT9x | Valttipeliä vastaan lähtö ässällä.
-| KQJx | KQJx |
-| KQT9 | KQT9 | Sangipeliä vastaan rouvalla lähtö pyytää partneria ablokeeraamaan jätkän, jos hänellä on se.
-| KJTx | KJTx |
-| KT9x | KT9x |
-| QJTx | QJTx |
-| QT9x | QT9x |
-| JT9x | JT9x |
-| T9xx | T9xx |
-| xxxx | xxxx | Sangipeliä vastaan monet lähtevät toiseksi suurimmalla. Kolmas ja viides -lähdöissä lähdetään kolmanneksi suurimmalla.
-| xxxxx | xxxxx | Kolmas ja viides -lähdöissä lähdetään viidenneksi suurimmalla.
+| [.underline]##**x**##x | [.underline]##**x**##x | Kaikki kahden kortin yhdistelmät, esim. AK, KJ, QJ, J5 ja 32.
+| A[.underline]##**K**##x | A[.underline]##**K**##x |
+| [.underline]##**K**##Qx | [.underline]##**K**##Qx |
+| [.underline]##**Q**##Jx | [.underline]##**Q**##Jx |
+| [.underline]##**J**##T9 | [.underline]##**J**##T9 |
+| [.underline]##**T**##9x | [.underline]##**T**##9x |
+| xx[.underline]##**x**## | xx[.underline]##**x**## | Kolmesta pienestä lähdetään usein pienimmällä. Vaihtoehtoja ovat MUD (ensin keskimmäinen, sitten suurin ja viimeiseksi pienin) tai lähtö suurimmalla, joka voidaan tulkita lähdöksi kahdesta kortista.
+| A[.underline]##**K**##Jx | A[.underline]##**K**##Jx |
+| [.underline]##**A**##QJx | A[.underline]##**Q**##Jx | Valttipeliä vastaan lähtö ässällä.
+| [.underline]##**A**##JT9 | A[.underline]##**J**##T9 | Valttipeliä vastaan lähtö ässällä.
+| [.underline]##**A**##T9x | A[.underline]##**T**##9x | Valttipeliä vastaan lähtö ässällä.
+| [.underline]##**K**##QJx | [.underline]##**K**##QJx |
+| [.underline]##**K**##QT9 | K[.underline]##**Q**##T9 | Sangipeliä vastaan rouvalla lähtö pyytää partneria ablokeeraamaan jätkän, jos hänellä on se.
+| K[.underline]##**J**##Tx | K[.underline]##**J**##Tx |
+| K[.underline]##**T**##9x | K[.underline]##**T**##9x |
+| [.underline]##**Q**##JTx | [.underline]##**Q**##JTx |
+| Q[.underline]##**T**##9x | Q[.underline]##**T**##9x |
+| [.underline]##**J**##T9x | [.underline]##**J**##T9x |
+| [.underline]##**T**##9xx | [.underline]##**T**##9xx |
+| xxx[.underline]##**x**## | xxx[.underline]##**x**## | Sangipeliä vastaan monet lähtevät toiseksi suurimmalla. Kolmas ja viides -lähdöissä lähdetään kolmanneksi suurimmalla.
+| xxx[.underline]##**x**##x | xxx[.underline]##**x**##x | Lähtö neljänneksi suurimmalla. Kolmas ja viides -lähdöissä lähdetään pienimmällä eli viidenneksi suurimmalla.
 |===
