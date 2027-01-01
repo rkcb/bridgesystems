@@ -64,8 +64,8 @@ Väriavaukset: 5542. Häiriöttömissä sarjoissa 1x - 1y - 1z käytössä <<xyz
 [%header, cols="1,1"]
 |===
 | Tilanne | Sopimus
-| Lähtö valttipeliä vastaan | <<standardard-leads,Vakiolähdöt>>
-| Lähtö NT:tä vastaan | <<standardard-leads,Vakiolähdöt>>
+| Lähtö valttipeliä vastaan | <<standardard-leads,Standardilähdöt, 11-sääntö>>
+| Lähtö NT:tä vastaan | <<standardard-leads,Standardilähdöt, 11-sääntö>>
 | Merkinannot ja sakaus | Sovittava
 |===
 

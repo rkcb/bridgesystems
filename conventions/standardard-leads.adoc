@@ -1,5 +1,5 @@
 [[standardard-leads]]
-== Vakiolähdöt
+== Standardilähdöt, 11-sääntö
 
 Korttiyhdistelmissä A = ässä, K = kuningas, Q = rouva, J = jätkä, T = kymppi ja x = pieni kortti.
 Lähtökortti on lihavoitu ja alleviivattu.
