@@ -1,0 +1,31 @@
+[[standardard-leads]]
+== Vakiolähdöt
+
+Korttiyhdistelmissä A = ässä, K = kuningas, Q = rouva, J = jätkä, T = kymppi ja x = pieni kortti.
+Taulukko näyttää korttiyhdistelmät. Lähtökortti on merkitty huomautuksiin silloin, kun se on erikseen määritelty.
+
+[%header, cols="1,1,4"]
+|===
+| Valttipeliä vastaan | Sangipeliä vastaan | Huomautus
+| xx | xx | Kaikki kahden kortin yhdistelmät, esim. AK, KJ, QJ, J5 ja 32.
+| AKx | AKx |
+| KQx | KQx |
+| QJx | QJx |
+| JT9 | JT9 |
+| T9x | T9x |
+| xxx | xxx | Kolmesta pienestä lähdetään usein pienimmällä. Vaihtoehtoja ovat MUD (ensin keskimmäinen, sitten suurin ja viimeiseksi pienin) tai lähtö suurimmalla, joka voidaan tulkita lähdöksi kahdesta kortista.
+| AKJx | AKJx |
+| AQJx | AQJx | Valttipeliä vastaan lähtö ässällä.
+| AJT9 | AJT9 | Valttipeliä vastaan lähtö ässällä.
+| AT9x | AT9x | Valttipeliä vastaan lähtö ässällä.
+| KQJx | KQJx |
+| KQT9 | KQT9 | Sangipeliä vastaan rouvalla lähtö pyytää partneria ablokeeraamaan jätkän, jos hänellä on se.
+| KJTx | KJTx |
+| KT9x | KT9x |
+| QJTx | QJTx |
+| QT9x | QT9x |
+| JT9x | JT9x |
+| T9xx | T9xx |
+| xxxx | xxxx | Sangipeliä vastaan monet lähtevät toiseksi suurimmalla. Kolmas ja viides -lähdöissä lähdetään kolmanneksi suurimmalla.
+| xxxxx | xxxxx | Kolmas ja viides -lähdöissä lähdetään viidenneksi suurimmalla.
+|===

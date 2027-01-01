@@ -8,18 +8,59 @@
 <title>Heikki ja Esa</title>
 <link rel="stylesheet" href="./asciidoc-style.css">
 </head>
-<body class="article henrik-system">
+<body class="article">
 <div id="header">
 <h1>Heikki ja Esa</h1>
 <div id="toc" class="toc">
 <div id="toctitle">Sisällysluettelo</div>
 <ul class="sectlevel1">
+<li><a href="#_pöytäkortti">Pöytäkortti</a>
+<ul class="sectlevel2">
 <li><a href="#_avaukset">Avaukset</a></li>
-<li><a href="#inverted-minors">Käänteiset alavärikorotukset (Inverted Minors)</a></li>
-<li><a href="#jacoby-2nt">Jacoby 2NT</a></li>
-<li><a href="#xyz">XYZ</a></li>
-<li><a href="#_kilpaileva_tarjoaminen">Kilpaileva tarjoaminen</a></li>
 <li><a href="#_lähdöt_ja_merkinannot">Lähdöt ja merkinannot</a></li>
+<li><a href="#_kilpatarjoukset">Kilpatarjoukset</a></li>
+</ul>
+</li>
+<li><a href="#_yhden_tason_avausten_jatkoja">Yhden tason avausten jatkoja</a>
+<ul class="sectlevel2">
+<li><a href="#inverted-minors">Käänteiset alavärikorotukset (Inverted Minors)</a>
+<ul class="sectlevel3">
+<li><a href="#_jatkot_kahden_tason_korotuksen_jälkeen">Jatkot kahden tason korotuksen jälkeen</a></li>
+</ul>
+</li>
+<li><a href="#jacoby-2nt">Jacoby 2NT</a>
+<ul class="sectlevel3">
+<li><a href="#_avaajan_toinen_tarjous">Avaajan toinen tarjous</a></li>
+<li><a href="#_vastaajan_jatkot">Vastaajan jatkot</a></li>
+</ul>
+</li>
+<li><a href="#xyz">XYZ</a>
+<ul class="sectlevel3">
+<li><a href="#_esimerkkejä">Esimerkkejä</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#_kilpaileva_tarjoaminen">Kilpaileva tarjoaminen</a>
+<ul class="sectlevel2">
+<li><a href="#multi-landy">Multi-Landy vastustajan 1NT-avausta vastaan</a>
+<ul class="sectlevel3">
+<li><a href="#_molemmat_ylävärit_1nt_2_passi">Molemmat ylävärit: (1NT) – 2&nbsp;<span class="green">&clubs;</span> – (passi) – ?</a></li>
+<li><a href="#_yksi_pitkä_yläväri_1nt_2_passi">Yksi pitkä yläväri: (1NT) – 2&nbsp;<span class="red">&diams;</span> – (passi) – ?</a></li>
+</ul>
+</li>
+<li><a href="#competitive-responses-5542">Vastaukset yhden tason väriavauksiin häirinnän jälkeen (5542)</a>
+<ul class="sectlevel3">
+<li><a href="#_tuki_avausvärissä">Tuki avausvärissä</a></li>
+<li><a href="#_vastustaja_ilmaisukahdentaa">Vastustaja ilmaisukahdentaa</a></li>
+<li><a href="#_yhden_tason_värivälitarjous">Yhden tason värivälitarjous</a></li>
+<li><a href="#_kahden_tason_värivälitarjous">Kahden tason värivälitarjous</a></li>
+<li><a href="#_sangi_ja_estovälitarjoukset">Sangi- ja estovälitarjoukset</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#standardard-leads">Vakiolähdöt</a></li>
 </ul>
 </div>
 </div>
@@ -27,93 +68,148 @@
 <div id="preamble">
 <div class="sectionbody">
 <a href="index.html" class="back-link">← Kaikki systeemit</a>
-<div class="paragraph">
-<p>Tarjoussysteemin runko. Merkintä <strong>Sovittava</strong> tarkoittaa, ettei sopimusta ole vielä kirjattu.</p>
-</div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_avaukset"><a class="anchor" href="#_avaukset"></a>Avaukset</h2>
+<h2 id="_pöytäkortti"><a class="anchor" href="#_pöytäkortti"></a>Pöytäkortti</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Yhden tason väriavaukset: 5542.</p>
+<p><strong>Sovittava</strong> = sopimusta ei vielä kirjattu.</p>
 </div>
-<table class="tableblock frame-all grid-all stretch">
+<div class="sect2">
+<h3 id="_avaukset"><a class="anchor" href="#_avaukset"></a>Avaukset</h3>
+<div class="paragraph">
+<p>Väriavaukset: 5542. Häiriöttömissä sarjoissa 1x - 1y - 1z käytössä <a href="#xyz">XYZ</a>.</p>
+</div>
+<table class="tableblock frame-none grid-none stretch">
 <colgroup>
-<col style="width: 25%;">
 <col style="width: 50%;">
-<col style="width: 25%;">
+<col style="width: 50%;">
 </colgroup>
 <thead>
 <tr>
 <th class="tableblock halign-left valign-top">Avaus</th>
-<th class="tableblock halign-left valign-top">Merkitys</th>
-<th class="tableblock halign-left valign-top">Pisteet</th>
+<th class="tableblock halign-left valign-top">Vastaus</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">1&nbsp;<span class="green">&clubs;</span></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Vähintään 2 ristiä</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">11+</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">1&clubs; = 2+&clubs;, 11+</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="#inverted-minors">Käänteiset alavärikorotukset</a>, 5+&clubs;, ei 4yv<br>
+2&clubs; = 11+ ap, yhden kierroksen vaatimus<br>
+3&clubs; = 6-10p, heikko</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">1&nbsp;<span class="red">&diams;</span></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Vähintään 4 ruutua</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">11+</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">1 <span class="red">&diams;</span> = 4+ <span class="red">&diams;</span>, 11+</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="#inverted-minors">Käänteiset alavärikorotukset</a>, 4+ <span class="red">&diams;</span>, ei 4yv<br>
+2 <span class="red">&diams;</span> = 11+ ap, yhden kierroksen vaatimus<br>
+3 <span class="red">&diams;</span> = 6-10p, heikko</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">1&nbsp;<span class="red">&hearts;</span></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Vähintään 5 herttaa</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">11+</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">1 <span class="red">&hearts;</span> = 5+ <span class="red">&hearts;</span>, 11+</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2NT = <a href="#jacoby-2nt">Jacoby 2NT</a>, 4+ <span class="red">&hearts;</span>, 13+p, tpv</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">1&nbsp;<span class="black">&spades;</span></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Vähintään 5 pataa</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">11+</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">1&spades; = 5+&spades;, 11+</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2NT = <a href="#jacoby-2nt">Jacoby 2NT</a>, 4+&spades;, 13+p, tpv</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">1NT / 2NT</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Sovittava</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">1NT / 2NT = Sovittava</p></td>
 <td class="tableblock halign-left valign-top"></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">2&nbsp;<span class="green">&clubs;</span></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Sovittava</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2&clubs; = Sovittava</p></td>
 <td class="tableblock halign-left valign-top"></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">2&nbsp;<span class="red">&diams;</span> / 2&nbsp;<span class="red">&hearts;</span> / 2&nbsp;<span class="black">&spades;</span></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Luonnollinen heikko avaus</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">6-10</p></td>
-</tr>
-<tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">3&nbsp;<span class="green">&clubs;</span> / 3&nbsp;<span class="red">&diams;</span> / 3&nbsp;<span class="red">&hearts;</span> / 3&nbsp;<span class="black">&spades;</span></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Luonnollinen heikko avaus tarjotussa värissä</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">6-10</p></td>
-</tr>
-<tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">3NT</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Gambling 3NT: 7k alaväri, jossa AKQ</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2 <span class="red">&diams;</span>, 2 <span class="red">&hearts;</span>, 2&spades; = luonnollinen, heikko, 6-10p</p></td>
 <td class="tableblock halign-left valign-top"></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">4&nbsp;<span class="green">&clubs;</span> / 4&nbsp;<span class="red">&diams;</span> / 4&nbsp;<span class="red">&hearts;</span> / 4&nbsp;<span class="black">&spades;</span></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Estoavaus tarjotussa värissä</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">3&clubs;, 3 <span class="red">&diams;</span>, 3 <span class="red">&hearts;</span>, 3&spades; = luonnollinen, heikko, 6-10p</p></td>
 <td class="tableblock halign-left valign-top"></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">4NT ja korkeammat avaukset</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Sovittava</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">3NT = Gambling, 7k alaväri, jossa AKQ</p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">4&clubs;, 4 <span class="red">&diams;</span>, 4 <span class="red">&hearts;</span>, 4&spades; = esto tarjotussa värissä</p></td>
 <td class="tableblock halign-left valign-top"></td>
 </tr>
 </tbody>
 </table>
 </div>
+<div class="sect2">
+<h3 id="_lähdöt_ja_merkinannot"><a class="anchor" href="#_lähdöt_ja_merkinannot"></a>Lähdöt ja merkinannot</h3>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 50%;">
+<col style="width: 50%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Tilanne</th>
+<th class="tableblock halign-left valign-top">Sopimus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Lähtö valttipeliä vastaan</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="#standardard-leads">Vakiolähdöt</a></p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Lähtö NT:tä vastaan</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="#standardard-leads">Vakiolähdöt</a></p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Merkinannot ja sakaus</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Sovittava</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="sect2">
+<h3 id="_kilpatarjoukset"><a class="anchor" href="#_kilpatarjoukset"></a>Kilpatarjoukset</h3>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 50%;">
+<col style="width: 50%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Tilanne</th>
+<th class="tableblock halign-left valign-top">Sopimus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Välitarjoukset</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Sovittava</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Kahdennukset</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Sovittava</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Vastustajan 1NT-avaus</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="#multi-landy">Multi-Landy</a></p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Vastustaja häiritsee yhden tason väriavauksen jälkeen</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="#competitive-responses-5542">Vastaukset (5542)</a><br>
+<a href="#inverted-minors">Käänteiset alavärikorotukset</a> ja <a href="#xyz">XYZ</a> eivät ole käytössä.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
 </div>
 <div class="sect1">
-<h2 id="inverted-minors"><a class="anchor" href="#inverted-minors"></a>Käänteiset alavärikorotukset (Inverted Minors)</h2>
+<h2 id="_yhden_tason_avausten_jatkoja"><a class="anchor" href="#_yhden_tason_avausten_jatkoja"></a>Yhden tason avausten jatkoja</h2>
 <div class="sectionbody">
+<div class="sect2">
+<h3 id="inverted-minors"><a class="anchor" href="#inverted-minors"></a>Käänteiset alavärikorotukset (Inverted Minors)</h3>
 <div class="paragraph">
 <p>Käänteiset korotukset ovat käytössä vain häiriöttömässä sarjassa, myös silloin kun vastaaja on jo passannut.
 Vastustajan kahdennuksen tai välitarjouksen jälkeen ne eivät ole käytössä.</p>
@@ -156,8 +252,8 @@ Jos avaajalla on vain kaksi ristiä, yhteisiä ristejä voi olla seitsemän.</p>
 <div class="paragraph">
 <p>Jakopisteitä ei lasketa mukaan 11 arvopisteen alarajaan.</p>
 </div>
-<div class="sect2">
-<h3 id="_jatkot_kahden_tason_korotuksen_jälkeen"><a class="anchor" href="#_jatkot_kahden_tason_korotuksen_jälkeen"></a>Jatkot kahden tason korotuksen jälkeen</h3>
+<div class="sect3">
+<h4 id="_jatkot_kahden_tason_korotuksen_jälkeen"><a class="anchor" href="#_jatkot_kahden_tason_korotuksen_jälkeen"></a>Jatkot kahden tason korotuksen jälkeen</h4>
 <div class="paragraph">
 <p><span class="review">Ehdotus</span>: pari selvittää, riittävätkö sivuvärien pidot sangipeliin.</p>
 </div>
@@ -199,10 +295,8 @@ Jos avaajalla on vain kaksi ristiä, yhteisiä ristejä voi olla seitsemän.</p>
 </table>
 </div>
 </div>
-</div>
-<div class="sect1">
-<h2 id="jacoby-2nt"><a class="anchor" href="#jacoby-2nt"></a>Jacoby 2NT</h2>
-<div class="sectionbody">
+<div class="sect2">
+<h3 id="jacoby-2nt"><a class="anchor" href="#jacoby-2nt"></a>Jacoby 2NT</h3>
 <div class="paragraph">
 <p>Vastaus 2NT avaukseen 1&nbsp;<span class="red">&hearts;</span> tai 1&nbsp;<span class="black">&spades;</span> lupaa <strong>vähintään neljän kortin tuen ja 13+p</strong>.
 Se on <span class="forcing">täyspelivaatimus</span>. Avausväri on sovittu valtiksi.</p>
@@ -210,8 +304,8 @@ Se on <span class="forcing">täyspelivaatimus</span>. Avausväri on sovittu valt
 <div class="paragraph">
 <p>Jacoby 2NT on käytössä myös vastustajan ilmaisukahdennuksen jälkeen, mutta ei väri- tai sangivälitarjouksen jälkeen.</p>
 </div>
-<div class="sect2">
-<h3 id="_avaajan_toinen_tarjous"><a class="anchor" href="#_avaajan_toinen_tarjous"></a>Avaajan toinen tarjous</h3>
+<div class="sect3">
+<h4 id="_avaajan_toinen_tarjous"><a class="anchor" href="#_avaajan_toinen_tarjous"></a>Avaajan toinen tarjous</h4>
 <table class="tableblock frame-all grid-all stretch">
 <colgroup>
 <col style="width: 25%;">
@@ -264,8 +358,8 @@ Se on <span class="forcing">täyspelivaatimus</span>. Avausväri on sovittu valt
 <p><strong>Sovittava:</strong> miten avaaja tarjoaa muilla käsillä ja kumpi näytetään ensin, jos kädessä on sekä lyhyys että vahva sivuväri.</p>
 </div>
 </div>
-<div class="sect2">
-<h3 id="_vastaajan_jatkot"><a class="anchor" href="#_vastaajan_jatkot"></a>Vastaajan jatkot</h3>
+<div class="sect3">
+<h4 id="_vastaajan_jatkot"><a class="anchor" href="#_vastaajan_jatkot"></a>Vastaajan jatkot</h4>
 <div class="ulist">
 <ul>
 <li>
@@ -303,13 +397,14 @@ Se on <span class="forcing">täyspelivaatimus</span>. Avausväri on sovittu valt
 </table>
 </div>
 </div>
-</div>
-<div class="sect1">
-<h2 id="xyz"><a class="anchor" href="#xyz"></a>XYZ</h2>
-<div class="sectionbody">
+<div class="sect2">
+<h3 id="xyz"><a class="anchor" href="#xyz"></a>XYZ</h3>
 <div class="paragraph">
-<p>XYZ on käytössä sarjan 1x - 1y - 1z jälkeen, kun parin kaikki kolme tarjousta ovat yhden tasolla ja vastustajat ovat vain passanneet.
+<p>XYZ on käytössä sarjan 1x - 1y - 1z jälkeen, kun parin kaikki kolme tarjousta ovat yhden tasolla.
 Avaajan toinen tarjous voi olla myös 1NT.</p>
+</div>
+<div class="paragraph">
+<p><strong>XYZ ei ole voimassa</strong>, jos vastustaja tekee missä tahansa vaiheessa muun tarjouksen kuin passin.</p>
 </div>
 <table class="tableblock frame-all grid-all stretch">
 <colgroup>
@@ -337,8 +432,8 @@ Avaajan toinen tarjous voi olla myös 1NT.</p>
 </tr>
 </tbody>
 </table>
-<div class="sect2">
-<h3 id="_esimerkkejä"><a class="anchor" href="#_esimerkkejä"></a>Esimerkkejä</h3>
+<div class="sect3">
+<h4 id="_esimerkkejä"><a class="anchor" href="#_esimerkkejä"></a>Esimerkkejä</h4>
 <div class="ulist">
 <ul>
 <li>
@@ -352,39 +447,10 @@ Avaajan toinen tarjous voi olla myös 1NT.</p>
 </div>
 </div>
 </div>
+</div>
 <div class="sect1">
 <h2 id="_kilpaileva_tarjoaminen"><a class="anchor" href="#_kilpaileva_tarjoaminen"></a>Kilpaileva tarjoaminen</h2>
 <div class="sectionbody">
-<table class="tableblock frame-all grid-all stretch">
-<colgroup>
-<col style="width: 33.3333%;">
-<col style="width: 66.6667%;">
-</colgroup>
-<thead>
-<tr>
-<th class="tableblock halign-left valign-top">Tilanne</th>
-<th class="tableblock halign-left valign-top">Sopimus</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Välitarjoukset</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Sovittava</p></td>
-</tr>
-<tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Kahdennukset</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Sovittava</p></td>
-</tr>
-<tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Puolustus vastustajan 1NT-avausta vastaan</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="#multi-landy">Multi-Landy</a></p></td>
-</tr>
-<tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Jatkot vastustajan häirinnän jälkeen</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="#competitive-responses-5542">Vastaukset yhden tason väriavauksiin (5542)</a>. <a href="#inverted-minors">Käänteiset alavärikorotukset</a> eivät ole käytössä.</p></td>
-</tr>
-</tbody>
-</table>
 <div class="sect2">
 <h3 id="multi-landy"><a class="anchor" href="#multi-landy"></a>Multi-Landy vastustajan 1NT-avausta vastaan</h3>
 <div class="paragraph">
@@ -784,31 +850,130 @@ Vastaajalla on inviittivoima ja tuki kumpaankin yläväriin.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_lähdöt_ja_merkinannot"><a class="anchor" href="#_lähdöt_ja_merkinannot"></a>Lähdöt ja merkinannot</h2>
+<h2 id="standardard-leads"><a class="anchor" href="#standardard-leads"></a>Vakiolähdöt</h2>
 <div class="sectionbody">
+<div class="paragraph">
+<p>Korttiyhdistelmissä A = ässä, K = kuningas, Q = rouva, J = jätkä, T = kymppi ja x = pieni kortti.
+Taulukko näyttää korttiyhdistelmät. Lähtökortti on merkitty huomautuksiin silloin, kun se on erikseen määritelty.</p>
+</div>
 <table class="tableblock frame-all grid-all stretch">
 <colgroup>
-<col style="width: 33.3333%;">
-<col style="width: 66.6667%;">
+<col style="width: 16.6666%;">
+<col style="width: 16.6666%;">
+<col style="width: 66.6668%;">
 </colgroup>
 <thead>
 <tr>
-<th class="tableblock halign-left valign-top">Tilanne</th>
-<th class="tableblock halign-left valign-top">Sopimus</th>
+<th class="tableblock halign-left valign-top">Valttipeliä vastaan</th>
+<th class="tableblock halign-left valign-top">Sangipeliä vastaan</th>
+<th class="tableblock halign-left valign-top">Huomautus</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Lähdöt valttipeliä vastaan</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Sovittava</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">xx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">xx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Kaikki kahden kortin yhdistelmät, esim. AK, KJ, QJ, J5 ja 32.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Lähdöt sangipeliä vastaan</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Sovittava</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">AKx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">AKx</p></td>
+<td class="tableblock halign-left valign-top"></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Merkinannot ja sakaus</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Sovittava</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">KQx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">KQx</p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">QJx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">QJx</p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">JT9</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">JT9</p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">T9x</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">T9x</p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">xxx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">xxx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Kolmesta pienestä lähdetään usein pienimmällä. Vaihtoehtoja ovat MUD (ensin keskimmäinen, sitten suurin ja viimeiseksi pienin) tai lähtö suurimmalla, joka voidaan tulkita lähdöksi kahdesta kortista.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">AKJx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">AKJx</p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">AQJx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">AQJx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Valttipeliä vastaan lähtö ässällä.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">AJT9</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">AJT9</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Valttipeliä vastaan lähtö ässällä.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">AT9x</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">AT9x</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Valttipeliä vastaan lähtö ässällä.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">KQJx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">KQJx</p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">KQT9</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">KQT9</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Sangipeliä vastaan rouvalla lähtö pyytää partneria ablokeeraamaan jätkän, jos hänellä on se.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">KJTx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">KJTx</p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">KT9x</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">KT9x</p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">QJTx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">QJTx</p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">QT9x</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">QT9x</p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">JT9x</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">JT9x</p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">T9xx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">T9xx</p></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">xxxx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">xxxx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Sangipeliä vastaan monet lähtevät toiseksi suurimmalla. Kolmas ja viides -lähdöissä lähdetään kolmanneksi suurimmalla.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">xxxxx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">xxxxx</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Kolmas ja viides -lähdöissä lähdetään viidenneksi suurimmalla.</p></td>
 </tr>
 </tbody>
 </table>
@@ -817,7 +982,7 @@ Vastaajalla on inviittivoima ja tuki kumpaankin yläväriin.</p>
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2027-01-01 00:46:33 +0200
+Last updated 2027-01-01 20:41:05 +0200
 </div>
 </div>
 </body>

@@ -1,11 +1,10 @@
 = Heikki ja Esa
 :lang: fi
-:role: henrik-system
 :stylesheet: asciidoc-style.css
 :linkcss:
 :toc:
 :toc-title: Sisällysluettelo
-:toclevels: 1
+:toclevels: 4
 :sectanchors:
 :jacoby-after-double:
 
@@ -13,55 +12,88 @@
 <a href="index.html" class="back-link">← Kaikki systeemit</a>
 ++++
 
-Tarjoussysteemin runko. Merkintä *Sovittava* tarkoittaa, ettei sopimusta ole vielä kirjattu.
+== Pöytäkortti
 
-== Avaukset
+*Sovittava* = sopimusta ei vielä kirjattu.
 
-Yhden tason väriavaukset: 5542.
+=== Avaukset
 
-[cols="1,2,1",options="header"]
+Väriavaukset: 5542. Häiriöttömissä sarjoissa 1x - 1y - 1z käytössä <<xyz,XYZ>>.
+
+[%header, cols="1,1", frame=none, grid=none]
 |===
-|Avaus |Merkitys |Pisteet
-|1&nbsp;[green]##&clubs;## |Vähintään 2 ristiä |11+
-|1&nbsp;[red]##&diams;## |Vähintään 4 ruutua |11+
-|1&nbsp;[red]##&hearts;## |Vähintään 5 herttaa |11+
-|1&nbsp;[black]##&spades;## |Vähintään 5 pataa |11+
-|1NT / 2NT |Sovittava |
-|2&nbsp;[green]##&clubs;## |Sovittava |
-|2&nbsp;[red]##&diams;## / 2&nbsp;[red]##&hearts;## / 2&nbsp;[black]##&spades;## |Luonnollinen heikko avaus |6-10
-|3&nbsp;[green]##&clubs;## / 3&nbsp;[red]##&diams;## / 3&nbsp;[red]##&hearts;## / 3&nbsp;[black]##&spades;## |Luonnollinen heikko avaus tarjotussa värissä |6-10
-|3NT |Gambling 3NT: 7k alaväri, jossa AKQ |
-|4&nbsp;[green]##&clubs;## / 4&nbsp;[red]##&diams;## / 4&nbsp;[red]##&hearts;## / 4&nbsp;[black]##&spades;## |Estoavaus tarjotussa värissä |
-|4NT ja korkeammat avaukset |Sovittava |
+| Avaus | Vastaus
+
+| 1&clubs; = 2+&clubs;, 11+
+| <<inverted-minors,Käänteiset alavärikorotukset>>, 5+&clubs;, ei 4yv +
+2&clubs; = 11+ ap, yhden kierroksen vaatimus +
+3&clubs; = 6-10p, heikko
+
+| 1 [red]#&diams;# = 4+ [red]#&diams;#, 11+
+| <<inverted-minors,Käänteiset alavärikorotukset>>, 4+ [red]#&diams;#, ei 4yv +
+2 [red]#&diams;# = 11+ ap, yhden kierroksen vaatimus +
+3 [red]#&diams;# = 6-10p, heikko
+
+| 1 [red]#&hearts;# = 5+ [red]#&hearts;#, 11+
+| 2NT = <<jacoby-2nt,Jacoby 2NT>>, 4+ [red]#&hearts;#, 13+p, tpv
+
+| 1&spades; = 5+&spades;, 11+
+| 2NT = <<jacoby-2nt,Jacoby 2NT>>, 4+&spades;, 13+p, tpv
+
+| 1NT / 2NT = Sovittava
+|
+
+| 2&clubs; = Sovittava
+|
+
+| 2 [red]#&diams;#, 2 [red]#&hearts;#, 2&spades; = luonnollinen, heikko, 6-10p
+|
+
+| 3&clubs;, 3 [red]#&diams;#, 3 [red]#&hearts;#, 3&spades; = luonnollinen, heikko, 6-10p
+|
+
+| 3NT = Gambling, 7k alaväri, jossa AKQ
+|
+
+| 4&clubs;, 4 [red]#&diams;#, 4 [red]#&hearts;#, 4&spades; = esto tarjotussa värissä
+|
 |===
 
-include::conventions/inverted-minors.adoc[]
+=== Lähdöt ja merkinannot
 
-include::conventions/jacoby-2nt.adoc[]
+[%header, cols="1,1"]
+|===
+| Tilanne | Sopimus
+| Lähtö valttipeliä vastaan | <<standardard-leads,Vakiolähdöt>>
+| Lähtö NT:tä vastaan | <<standardard-leads,Vakiolähdöt>>
+| Merkinannot ja sakaus | Sovittava
+|===
 
-include::conventions/xyz.adoc[]
+=== Kilpatarjoukset
+
+[%header, cols="1,1"]
+|===
+| Tilanne | Sopimus
+| Välitarjoukset | Sovittava
+| Kahdennukset | Sovittava
+| Vastustajan 1NT-avaus | <<multi-landy,Multi-Landy>>
+| Vastustaja häiritsee yhden tason väriavauksen jälkeen
+| <<competitive-responses-5542,Vastaukset (5542)>> +
+<<inverted-minors,Käänteiset alavärikorotukset>> ja <<xyz,XYZ>> eivät ole käytössä.
+|===
+
+== Yhden tason avausten jatkoja
+
+include::conventions/inverted-minors.adoc[leveloffset=+1]
+
+include::conventions/jacoby-2nt.adoc[leveloffset=+1]
+
+include::conventions/xyz.adoc[leveloffset=+1]
 
 == Kilpaileva tarjoaminen
-
-[cols="1,2",options="header"]
-|===
-|Tilanne |Sopimus
-|Välitarjoukset |Sovittava
-|Kahdennukset |Sovittava
-|Puolustus vastustajan 1NT-avausta vastaan |<<multi-landy,Multi-Landy>>
-|Jatkot vastustajan häirinnän jälkeen |<<competitive-responses-5542,Vastaukset yhden tason väriavauksiin (5542)>>. <<inverted-minors,Käänteiset alavärikorotukset>> eivät ole käytössä.
-|===
 
 include::conventions/multi-landy.adoc[]
 
 include::conventions/competitive-responses-5542.adoc[]
 
-== Lähdöt ja merkinannot
-
-[cols="1,2",options="header"]
-|===
-|Tilanne |Sopimus
-|Lähdöt valttipeliä vastaan |Sovittava
-|Lähdöt sangipeliä vastaan |Sovittava
-|Merkinannot ja sakaus |Sovittava
-|===
+include::conventions/standardard-leads.adoc[]
